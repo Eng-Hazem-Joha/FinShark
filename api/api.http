@@ -1,0 +1,27 @@
+@api_HostAddress = http://localhost:5108
+
+GET {{api_HostAddress}}/api/comment
+
+###
+POST {{api_HostAddress}}/api/account/register
+Content-Type: application/json
+
+{
+    "username": "ZeckoIvestor9991",
+    "email":"zeckoivestor9991@gmail.com",
+    "password":"Zeckoinvestor@991"
+}
+
+###
+
+PUT {{api_HostAddress}}/api/comment/4
+Content-Type: application/json
+
+{
+    "title": "string Hello title",
+    "content":"string Hello content"
+}
+
+###
+
+DELETE {{api_HostAddress}}/api/comment/4
